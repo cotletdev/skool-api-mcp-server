@@ -91,7 +91,7 @@ These are real jobs Skool users asked about. Cotlet lets ChatGPT, Claude or any 
 
 #### How do I connect Skool to GoHighLevel so every new paid member and their membership-question answers become a contact with the right tag?
 
-Partly. Skool's Zapier plugin, on the Pro plan, sends new paid members and Membership Questions answers out as they arrive. With Cotlet, your agent reads your members and their answers in Skool and adds each to GoHighLevel with a tag, both signed in in your Cloud Browser. Nothing is added until you say yes.
+Yes. Skool's Zapier plugin, on the Pro plan, sends new paid members and Membership Questions answers. With Cotlet, an automation reads new members and their answers in Skool hourly in the cloud and adds each to GoHighLevel with a tag. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read this week's new Skool members with their membership answers and add each to GoHighLevel as a contact tagged Skool member."
 
@@ -99,7 +99,7 @@ As an API endpoint: Yes. Save the new-member read as an endpoint in Cotlet and c
 
 #### How do I add new Skool members to Kit, Mailchimp or Flodesk automatically, with tags by tier?
 
-Partly. Skool has no email tool sync of its own, only the Pro-plan Zapier plugin for new paid members. With Cotlet, your agent reads new members in your signed-in Skool group and adds them to Kit, Mailchimp or Flodesk with the tag you name. Nothing is added until you say yes.
+Yes. Skool has no email tool sync, only the Pro-plan Zapier plugin for new paid members. With Cotlet, an automation reads new members in your Skool group hourly in the cloud and adds them to Kit, Mailchimp or Flodesk with your tag. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Add every Skool member who joined this week to my Kit list with the tag for their tier. Show me the list first."
 
@@ -107,7 +107,7 @@ As an API endpoint: Yes. Save the new-member read as an endpoint in Cotlet and c
 
 #### How do I link paid Skool members to my own app and remove their access when their Skool subscription ends?
 
-Partly. Skool's Zapier plugin has no trigger for cancelled members. With Cotlet, your agent reads the churned and cancelling members in your Skool group and removes or blocks the same people in your own web app, signed in in the same Cloud Browser. Nothing changes until you say yes.
+Yes. Skool's Zapier plugin has no trigger for cancelled members. With Cotlet, an automation reads churned and cancelling members in your Skool group daily in the cloud and removes or blocks them in your own web app. Nothing is removed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List Skool members who cancelled or left this week and show me which of them still have access in my membership site."
 
@@ -115,7 +115,7 @@ As an API endpoint: Yes. Save the cancelled-member list as an endpoint in Cotlet
 
 #### I sell through ThriveCart, Stripe or Square outside Skool. How do I give buyers the right Skool course access automatically?
 
-Partly. Skool's Zapier plugin, on the Pro plan, can give a member access to a course. With Cotlet, your agent reads new buyers in ThriveCart or Stripe and gives each the course in their Membership settings in Skool. Nothing is changed until you say yes.
+Yes. Skool's Zapier plugin, on the Pro plan, can give a member access to a course. With Cotlet, an automation reads new buyers in ThriveCart or Stripe hourly in the cloud and gives each the course in their Membership settings in Skool. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read today's new buyers in ThriveCart and give each the Advanced course in their Skool Membership settings. Show me the list first."
 
@@ -147,7 +147,7 @@ As an API endpoint: Yes. Save the answer read as an endpoint in Cotlet and call 
 
 #### How do I bulk-import members into Skool from a CSV, and what happens to their course access?
 
-Partly. Skool's Invite tab imports a CSV of emails and sends the invites on its own. With Cotlet, your agent can then give each member who joins the right course in their Membership settings, following the list you provide. Nothing is changed until you say yes.
+Yes. Skool's Invite tab imports a CSV of emails and sends the invites on its own. With Cotlet, your agent can run that import and then give each member who joins the right course in their Membership settings, following the list you provide. Nothing is changed until you say yes. After that it does the whole list on its own.
 
 Ask your agent: "Take this list of members who joined from my old platform and give each the Starter course in Skool once they have joined."
 
@@ -161,13 +161,13 @@ Ask your agent: "Save every post and comment in my Skool group, the text and vid
 
 #### Can AI send each new Skool member a personal welcome DM and a Day 1, Day 3, Day 7 follow-up, or is the built-in AutoDM all I get?
 
-Partly. Skool's AutoDM, on the Pro plan, sends one fixed welcome 1 to 5 minutes after someone joins, with no Day 3 or Day 7 steps. With Cotlet, your agent drafts a personal message for each new member. Skool's platform policy bars bots that message members, so you send each one. Nothing is sent until you say yes.
+Partly. Skool's AutoDM, on the Pro plan, sends one fixed welcome 1 to 5 minutes after someone joins, with no Day 3 or Day 7 steps. With Cotlet, your agent drafts a personal message for each new member. Skool's platform policy bars automated messages to members, so you send each one. Nothing is sent until you say yes.
 
 Ask your agent: "List members who joined this week and draft a short personal welcome for each with their first name and the Start Here lesson link."
 
 #### Can ChatGPT or Claude reply to comments in my Skool community in my voice, and is that allowed by Skool?
 
-Partly. Skool's platform policy says not to use bots to post, comment or message others, so unattended replies put your account at risk. With Cotlet, your agent finds posts and comments that have no answer and drafts a reply in your voice for each. Nothing is posted until you say yes.
+Partly. Skool's platform policy says not to use automation to post, comment or message others, so unattended replies put your account at risk. With Cotlet, your agent finds posts and comments that have no answer and drafts a reply in your voice for each. Nothing is posted until you say yes.
 
 Ask your agent: "Find Skool posts from the last 3 days with no comments and draft a reply in my voice for each. Post nothing yet."
 
@@ -203,7 +203,7 @@ As an API endpoint: Yes. Save the screening as an endpoint in Cotlet and call it
 
 #### Can AI tell me which Skool members went silent and are likely to cancel, and message them before they do?
 
-Partly. Skool's help centre shows no way to find silent members. With Cotlet, your agent reads your members' level, points and cancelling status, lists those who have gone quiet and drafts a check-in for each. Skool's platform policy bars bots that message members. Nothing is sent until you say yes.
+Partly. Skool's help centre shows no way to find silent members. With Cotlet, your agent reads your members' level, points and cancelling status, lists those who have gone quiet and drafts a check-in for each. Skool's platform policy bars automated messages to members, so you send them. Nothing is sent until you say yes.
 
 Ask your agent: "List Skool members who are cancelling or have low points and did not join this month, and draft a short check-in for each."
 
